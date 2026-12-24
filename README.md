@@ -1,5 +1,5 @@
-# About Me:
-Postgraduate Computer Science student with a career focus on Generative AI. Currently building my skills in AI agents, Retrieval-Augmented Generation (RAG) and backend development with FastAPI. At present, I'm working on a student helpdesk project based on the Model Context Protocol (MCP).
+# Who's me ?
+I'm Sivakumar. Postgraduate Computer Science student with a career focus on Generative AI. Currently building my skills in AI agents, Retrieval-Augmented Generation (RAG) and backend development with FastAPI. At present, I'm working on a student helpdesk project based on the Model Context Protocol (MCP).
 
 
 ## Socials:
